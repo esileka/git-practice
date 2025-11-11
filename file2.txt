@@ -1,1 +1,7 @@
-Learning Git basics
+ HEAD
+Learning Git!
+Ky eshte file nr 2
+ fe4c595 (Shtova file2.txt)
+
+
+
