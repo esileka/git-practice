@@ -1,1 +1,6 @@
+ HEAD
 This is a new feature
+
+Ky eshte nje feature i ri 
+ 890c208 (Shtova feature.txt)
+
