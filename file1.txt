@@ -1,1 +1,5 @@
+ HEAD
 Hello GIT !
+
+ Hello World 
+ 06a05fe (Shtova file1.txt)
